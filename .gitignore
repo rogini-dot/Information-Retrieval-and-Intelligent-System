@@ -1,0 +1,10 @@
+﻿.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+knowledge_base/
+uploaded_images/
+generated_files/
+face_descriptor.json
